@@ -23,3 +23,4 @@ Respecto a este último punto, hemos concordado hacer issues al estilo de histor
 
 Hemos acordado también que cada uno hará, en principio, las pruebas de lo que implemente.
 La parte adquirida del otro grupo queda pendiente de repartir a la espera de una reunión con ellos.
+(13/03/2018) Sobre la reunión con el otro grupo, el lunes 12 no se realiza, faltaba ÁlvaroC, hablamos de hacerla el martes 13, pero después de preguntarles si nos reuníamos hoy o no, deciden que no hace falta, que han hablado entre ellos dos y que si tienen alguna duda nos avisan.
