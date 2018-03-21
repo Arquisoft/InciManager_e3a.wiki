@@ -24,3 +24,31 @@ Respecto a este último punto, hemos concordado hacer issues al estilo de histor
 Hemos acordado también que cada uno hará, en principio, las pruebas de lo que implemente.
 La parte adquirida del otro grupo queda pendiente de repartir a la espera de una reunión con ellos.
 (13/03/2018) Sobre la reunión con el otro grupo, el lunes 12 no se realiza, faltaba ÁlvaroC, hablamos de hacerla el martes 13, pero después de preguntarles si nos reuníamos hoy o no, deciden que no hace falta, que han hablado entre ellos dos y que si tienen alguna duda nos avisan.
+
+Acta nº2 (19/03/2018)
+
+Participantes:
+- Saúl
+- Amelia
+- Pelayo
+- Francisco
+
+Revisamos lo que tenemos implementado hasta ahora. 
+Nos falta añadir la posibilidad de que un agente (no sensor) se loguee en el sistema para dar de alta una incidencia.
+Falla buscar un agente en la BD por su usuario y contraseña por temas de encriptación de contraseña.
+Surgen dudas sobre modelo de datos y bd que trataremos en próxima reunión.
+
+Se avisa a Álvaro Glez. y Álvaro Cabrero de que en este repositorio hay un modelo de datos inicial que puden coger para su módulo, lo que facilitará la futura integración.
+
+Acta nº3 (21/03/2018)
+
+Participantes:
+- Saúl
+- Amelia
+- Pelayo
+- Francisco
+
+A petición de Fran se hace reunión para tratar el tema del modelo de dominio, BD e intregración del módulo Agentes con InciManager.
+Se acuerda intentar hacer ya esa integración para poder llamar a Agentes para verificar si un agente está dado de alta en el sistema.
+Se acuerda trabajar con la Entidad Agente (TAGENTES) en lugar de Loader que tenía el módulo Agents.
+Se hace reparto de tareas por issues.
