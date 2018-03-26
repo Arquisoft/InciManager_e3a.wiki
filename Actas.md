@@ -52,3 +52,17 @@ A petición de Fran se hace reunión para tratar el tema del modelo de dominio, 
 Se acuerda intentar hacer ya esa integración para poder llamar a Agentes para verificar si un agente está dado de alta en el sistema.
 Se acuerda trabajar con la Entidad Agente (TAGENTES) en lugar de Loader que tenía el módulo Agents.
 Se hace reparto de tareas por issues.
+
+
+# Acta nº4 (26/03/2018)
+
+Participantes:
+- Saúl
+- Amelia
+- Pelayo
+- Francisco
+
+Después de la revisión con Labra (en la que nos ha indicado que debemos hacer pruebas urgentemente). Para compensar la diferencias entre los dos proyectos nos vamos a repartir el trabajo de la siguiente manera:
+- Pelayo: hacer pruebas unitarias y selenium
+- Francisco y Saúl: realizar funcionalidades de Dashboard
+- Amelia: sistema kafka de Dashboard y conectarlo con kafka
